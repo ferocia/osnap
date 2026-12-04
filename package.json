@@ -12,6 +12,7 @@
   },
   "description": "A CLI for grabbing ios/android screenshots and saving to your clipboard or filesystem.",
   "resolutions": {
+    "glob": "^14.0.6",
     "got": "^11.8.5",
     "tar": "^8.0.2",
     "tmp": "0.2.7"
